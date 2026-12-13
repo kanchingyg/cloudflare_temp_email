@@ -19,6 +19,7 @@
 
 ### 新機能
 
+- feat: |Mailbox| `normalizeMailboxAddress` ヘルパーと公開 API `GET /open_api/mailbox/normalize` を追加し、トリム済み／`Name <addr>` 形式のアドレスを正規化します。
 - feat: |Webhook| Bark プリセットを改善し、POST `/push` で `device_key` を URL ではなく JSON ボディに入れるようにしました。メール本文は既定では含まれなくなり、保存済みの Webhook 設定は変わりません。
 - feat: |i18n| フロントエンド、Worker、Telegram、ドキュメントに繁体字中国語、フランス語、ロシア語、イタリア語を追加。
 - feat: |i18n| Worker のエラーと Telegram の言語選択を多言語化し、アラビア語のドキュメントを追加
