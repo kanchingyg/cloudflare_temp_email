@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-temp-email",
+  "private": true,
+  "type": "module",
+  "description": "Root package for flaregate dogfood (Worker lives in worker/)",
+  "scripts": {
+    "flaregate": "bunx -y github:kanchingyg/flaregate#e7fc5df",
+    "check": "bun run flaregate -- check",
+    "ship": "bun run flaregate -- ship",
+    "verify": "bun run flaregate -- verify",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

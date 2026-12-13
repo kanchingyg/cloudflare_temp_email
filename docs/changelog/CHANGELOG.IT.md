@@ -33,6 +33,7 @@
 
 ### Miglioramenti
 
+- docs: |Dev| Abilitare flaregate (`e7fc5df`) nella root del repo per controlli locali del raggio d’impatto; vedi `docs/flaregate-dogfood.md`.
 - perf: |Casella di posta| La casella principale e la modalità semplice non contano i messaggi per impostazione predefinita. Per usare il conteggio nella paginazione, attiva «Mostra il numero totale di pagine» in Aspetto.
 - docs: |Docs| Aggiungere al README e alla guida rapida una richiesta da copiare per la distribuzione con un agente IA.
 

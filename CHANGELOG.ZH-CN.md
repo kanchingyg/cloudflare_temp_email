@@ -33,6 +33,7 @@
 
 ### 改进
 
+- docs: |开发| 在仓库根目录接入 flaregate（`e7fc5df`）用于本地影响面检查；详见 `docs/flaregate-dogfood.md`。
 - perf: |邮箱| 主邮箱和极简模式默认不统计邮件总数，可在「外观」开启「显示总页数」。
 - docs: |Docs| 在 README 和快速开始中加入可复制的 AI Agent 部署提示词。
 

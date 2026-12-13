@@ -33,6 +33,7 @@
 
 ### Melhorias
 
+- docs: |Dev| Adotar flaregate (`e7fc5df`) na raiz do repositório para checagens locais de raio de impacto; ver `docs/flaregate-dogfood.md`.
 - perf: |Caixa de entrada| A caixa de entrada principal e o modo simples não contam os e-mails por padrão. Ative “Mostrar o total de páginas” em Aparência para usar o total na paginação.
 - docs: |Docs| Adicionar ao README e ao guia de início rápido uma instrução copiável para implantar com um agente de IA.
 

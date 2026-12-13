@@ -33,6 +33,7 @@
 
 ### 改進
 
+- docs: |開發| 在倉庫根目錄接入 flaregate（`e7fc5df`）用於本地影響範圍檢查；詳見 `docs/flaregate-dogfood.md`。
 - perf: |信箱| 主信箱和極簡模式預設不統計郵件總數，可在「外觀」開啟「顯示總頁數」。
 - docs: |Docs| 在 README 和快速開始中加入可複製的 AI Agent 部署提示詞。
 

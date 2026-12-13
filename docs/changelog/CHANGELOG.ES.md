@@ -33,6 +33,7 @@
 
 ### Mejoras
 
+- docs: |Dev| Activar flaregate (`e7fc5df`) en la raíz del repo para comprobaciones locales de radio de impacto; ver `docs/flaregate-dogfood.md`.
 - perf: |Buzón| La bandeja principal y el modo simple omiten el recuento por defecto. Activa «Mostrar el total de páginas» en Apariencia para usar el recuento en la paginación.
 - docs: |Docs| Añadir una instrucción copiable para desplegar con un agente de IA al README y a la guía de inicio rápido.
 
