@@ -19,6 +19,7 @@
 
 ### 新功能
 
+- feat: |Mailbox| 新增 `normalizeMailboxAddress` 助手与公开接口 `GET /open_api/mailbox/normalize`，用于规范化修剪后的邮箱地址及 `Name <addr>` 形式。
 - feat: |Webhook| 改进 Bark 模板：改用 POST `/push`，`device_key` 放在 JSON 请求体而非 URL 中；默认不再包含邮件正文，已保存的 Webhook 配置不受影响。
 - feat: |i18n| 为前端、Worker、Telegram 和文档加入繁体中文、法语、俄语和意大利语。
 - feat: |i18n| 补齐 Worker 错误提示、Telegram 语言选择和阿拉伯语文档

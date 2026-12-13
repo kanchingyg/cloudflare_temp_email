@@ -19,6 +19,7 @@
 
 ### Neue Funktionen
 
+- feat: |Mailbox| Fügt den Helper `normalizeMailboxAddress` und den öffentlichen Endpunkt `GET /open_api/mailbox/normalize` hinzu, um getrimmte Adressen und `Name <addr>`-Formen zu normalisieren.
 - feat: |Webhook| Die Bark-Vorlage auf POST `/push` verbessern, mit `device_key` im JSON-Text statt in der URL; der Mailinhalt wird standardmäßig nicht mehr mitgesendet, und gespeicherte Webhook-Konfigurationen bleiben unverändert.
 - feat: |i18n| Traditionelles Chinesisch, Französisch, Russisch und Italienisch für Oberfläche, Worker, Telegram und Dokumentation hinzufügen.
 - feat: |i18n| Worker-Fehlermeldungen und Telegram-Sprachauswahl übersetzen und die arabische Dokumentation ergänzen
