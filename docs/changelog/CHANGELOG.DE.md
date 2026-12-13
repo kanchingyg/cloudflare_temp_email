@@ -33,6 +33,7 @@
 
 ### Verbesserungen
 
+- docs: |Dev| flaregate (`e7fc5df`) im Repo-Root für lokale Blast-Radius-Checks; siehe `docs/flaregate-dogfood.md`.
 - perf: |Postfach| Der Hauptposteingang und der einfache Modus zählen E-Mails standardmäßig nicht. Unter „Darstellung“ lässt sich „Gesamtzahl der Seiten anzeigen“ einschalten.
 - docs: |Docs| Einen kopierbaren Prompt für die Bereitstellung mit einem KI-Agenten in README und Schnellstart ergänzen.
 

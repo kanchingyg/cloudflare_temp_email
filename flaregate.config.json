@@ -1,0 +1,18 @@
+{
+  "wranglerConfigs": [
+    "worker/wrangler.toml"
+  ],
+  "sources": [
+    "fg-dogfood.ts",
+    "worker/src/**/*.{ts,tsx,mts,cts,js,mjs,jsx}"
+  ],
+  "tests": [
+    "worker/**/*.{test,spec}.{ts,tsx,mts,js,mjs}"
+  ],
+  "migrations": [
+    "db/**/*.sql",
+    "**/migrations/**/*.sql"
+  ],
+  "dryRun": false,
+  "security": "warn"
+}
