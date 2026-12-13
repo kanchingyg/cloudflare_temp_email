@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "worker/src/**/*.{ts,tsx,mts,cts,js,mjs}"
+  ],
+  "tests": [
+    "worker/src/**/*.{test,spec}.{ts,tsx,mts,js,mjs}"
+  ],
+  "workerTests": [
+    "worker/src/**/*.worker.{test,spec}.{ts,tsx,mts,js,mjs}"
+  ],
+  "lint": "none",
+  "security": "warn"
+}

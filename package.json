@@ -1,0 +1,19 @@
+{
+  "name": "cloudflare_temp_email",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39",
+  "scripts": {
+    "flaregate": "npx -y --package=github:kanchingyg/flaregate#9b204ae9cd57 flaregate",
+    "check": "bun run --silent flaregate -- check",
+    "ship": "bun run --silent flaregate -- ship",
+    "verify": "bun run --silent flaregate -- verify",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "typescript": "5.8.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}
