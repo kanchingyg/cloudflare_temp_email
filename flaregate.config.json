@@ -9,5 +9,7 @@
     "worker/src/**/*.worker.{test,spec}.{ts,tsx,mts,js,mjs}"
   ],
   "lint": "none",
-  "security": "warn"
+  "security": "warn",
+  "dryRun": false,
+  "wranglerConfigs": []
 }
